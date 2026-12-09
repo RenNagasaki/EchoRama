@@ -1,6 +1,8 @@
-[![Discord](https://img.shields.io/badge/Join-Discord-blue)](https://discord.gg/5gesjDfDBr)
+<p align="center"><img src="site/images/icon.png" width="96" height="96" alt=""></p>
+<h1 align="center">Echorama - Capture the world</h1>
 
-# Echorama - Capture the world
+<p align="center"><a href="https://discord.gg/5gesjDfDBr"><img src="https://img.shields.io/badge/Join-Discord-blue" alt="Discord"></a></p>
+
 Turn your FFXIV snapshots into sweeping scenic views—effortlessly capture the grandeur of Eorzea.
 
 ## Dislaimer: 
