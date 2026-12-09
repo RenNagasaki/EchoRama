@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "repository": "RenNagasaki/Echorama",
+  "description": "FFXIV Dalamud plugin that captures multi-angle screenshots in game and stitches them into a panorama.",
+  "topics": [
+    "ffxiv",
+    "final-fantasy-xiv",
+    "dalamud",
+    "dalamud-plugin",
+    "panorama",
+    "screenshot",
+    "csharp"
+  ]
+}
