@@ -1,6 +1,7 @@
 {
     "Author": "Ren Nagasaki",
     "Name": "Echorama",
+    "RepoUrl": "https://github.com/RenNagasaki/Echorama",
     "Punchline": "Create 360 Panorama Images of your current position",
     "Description": "Create 360 Panorama Images of your current position /er",
     "ApplicableVersion": "any",
